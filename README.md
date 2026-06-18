@@ -20,4 +20,8 @@ Welcome to my GitHub Profile.
 
 ## My GitHub Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME)](https://github.com/dipakhajjj)
+# Hi there 👋
+
+## My GitHub Activity
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dipakhajjj)](https://github.com/dipakhajjj)
